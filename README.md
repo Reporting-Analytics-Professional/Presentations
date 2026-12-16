@@ -15,5 +15,7 @@ A report originating in Microsoft Excel via data import. Charts and graphs are l
 <h1 align="center">Additional Links</h1>
 
 <h1 align="center">
- <a href="https://github.com/Reporting-Analytics-Professional/Dashboards">Dashboards</a>  <a href="https://github.com/Reporting-Analytics-Professional/Reports">Reports</a>  <a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a> 
+<a href="https://github.com/Reporting-Analytics-Professional/Reporting-Analytics-Professional">Bio</a> 
+<a href="https://github.com/Reporting-Analytics-Professional/Dashboards">Dashboards</a>  
+<a href="https://github.com/Reporting-Analytics-Professional/Reports">Reports</a>  <a href="https://github.com/Reporting-Analytics-Professional/Templates">Templates</a> 
 </h1>

@@ -12,7 +12,6 @@ A report originating in Microsoft Excel via data import. Charts and graphs are l
 ![Europe Phone Stats](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/Reporting-Analytics-Professional-patch-1/Europe%20Phone%20Stats.jpg)
 
 <BR>
-<BR>
 <h1 align="center">Additional Links</h1>
 
 <h1 align="center">

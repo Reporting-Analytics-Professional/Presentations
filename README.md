@@ -7,4 +7,4 @@ A report originating in Microsoft Excel via data import. Charts and graphs are l
 
 ### Europe Phone Stats:
 
-![Adverse Reactions](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Europe%20Phone%20Stats.jpg)
+![Europe Phone Stats](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/Reporting-Analytics-Professional-patch-1/Europe%20Phone%20Stats.jpg)
